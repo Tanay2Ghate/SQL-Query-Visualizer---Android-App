@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#00BCD4</color>
+    <color name="background_dark">#1A1A2E</color>
+    <color name="background_light">#F5F5F5</color>
+    <color name="error_color">#D32F2F</color>
+    <color name="primary">#3F51B5</color>
+    <color name="primary_dark">#303F9F</color>
+    <color name="success_color">#388E3C</color>
+    <color name="surface_dark">#16213E</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_primary_light">#212121</color>
+    <color name="text_secondary_dark">#BDBDBD</color>
+    <color name="text_secondary_light">#757575</color>
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+    <dimen name="card_margin">8dp</dimen>
+    <dimen name="card_radius">12dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+    <string name="action_clear">Clear</string>
+    <string name="action_clear_history">Clear All History</string>
+    <string name="action_copy_explanation">Copy Explanation</string>
+    <string name="action_parse">Parse Query</string>
+    <string name="action_save_history">Save to History</string>
+    <string name="app_name">SQL Query Visualizer</string>
+    <string name="error_empty_query">Query cannot be empty.</string>
+    <string name="error_invalid_query">Invalid query structure.</string>
+    <string name="hint_sql_query">Enter your SQL query here...</string>
+    <string name="nav_editor">Editor</string>
+    <string name="nav_history">History</string>
+    <string name="nav_samples">Samples</string>
+    <string name="nav_settings">Settings</string>
+    <string name="title_activity_editor">SQL Editor</string>
+    <string name="title_activity_history">Query History</string>
+    <string name="title_activity_samples">Sample Queries</string>
+    <string name="title_activity_settings">Settings</string>
+    <string name="title_activity_visualization">Visualization</string>
+    <string name="welcome_desc">Learn how SQL queries execute step-by-step.</string>
+    <string name="welcome_title">Welcome to SQL Visualizer</string>
+    <style name="Theme.SQLQueryVisualizer" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/surface_light</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/accent</item>
+        <item name="colorOnSecondary">@color/surface_light</item>
+        
+        <item name="android:colorBackground">@color/background_light</item>
+        <item name="colorSurface">@color/surface_light</item>
+        <item name="colorError">@color/error_color</item>
+    </style>
+    <style name="Theme.SQLQueryVisualizer.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>

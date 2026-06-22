@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">SQL Query Visualizer</string>
+    <string name="title_activity_editor">SQL Editor</string>
+    <string name="title_activity_visualization">Visualization</string>
+    <string name="title_activity_history">Query History</string>
+    <string name="title_activity_samples">Sample Queries</string>
+    <string name="title_activity_settings">Settings</string>
+    
+    <string name="action_parse">Parse Query</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_save_history">Save to History</string>
+    <string name="action_copy_explanation">Copy Explanation</string>
+    <string name="action_clear_history">Clear All History</string>
+    
+    <string name="hint_sql_query">Enter your SQL query here...</string>
+    <string name="error_empty_query">Query cannot be empty.</string>
+    <string name="error_invalid_query">Invalid query structure.</string>
+    
+    <string name="nav_editor">Editor</string>
+    <string name="nav_history">History</string>
+    <string name="nav_samples">Samples</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="welcome_title">Welcome to SQL Visualizer</string>
+    <string name="welcome_desc">Learn how SQL queries execute step-by-step.</string>
+</resources>

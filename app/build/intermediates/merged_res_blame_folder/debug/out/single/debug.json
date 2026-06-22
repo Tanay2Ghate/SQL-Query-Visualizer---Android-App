@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-merged_res-32:\\drawable_ic_code.xml.flat",
+        "source": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-main-34:\\drawable\\ic_code.xml"
+    },
+    {
+        "merged": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-merged_res-32:\\layout_item_sample.xml.flat",
+        "source": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-main-34:\\layout\\item_sample.xml"
+    },
+    {
+        "merged": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-merged_res-32:\\layout_fragment_samples.xml.flat",
+        "source": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-main-34:\\layout\\fragment_samples.xml"
+    },
+    {
+        "merged": "com.tanay.sqlvisualizer.app-merged_res-32:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.tanay.sqlvisualizer.app-main-34:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-merged_res-32:\\layout_fragment_settings.xml.flat",
+        "source": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-main-34:\\layout\\fragment_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-merged_res-32:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-main-34:\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-merged_res-32:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-main-34:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-merged_res-32:\\layout_item_step.xml.flat",
+        "source": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-main-34:\\layout\\item_step.xml"
+    },
+    {
+        "merged": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-merged_res-32:\\layout_fragment_history.xml.flat",
+        "source": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-main-34:\\layout\\fragment_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-merged_res-32:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-main-34:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-merged_res-32:\\layout_fragment_editor.xml.flat",
+        "source": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-main-34:\\layout\\fragment_editor.xml"
+    },
+    {
+        "merged": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-merged_res-32:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-main-34:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-merged_res-32:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-main-34:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-merged_res-32:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-main-34:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-merged_res-32:\\layout_activity_visualization.xml.flat",
+        "source": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-main-34:\\layout\\activity_visualization.xml"
+    },
+    {
+        "merged": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-merged_res-32:\\drawable_ic_history.xml.flat",
+        "source": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-main-34:\\drawable\\ic_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-merged_res-32:\\layout_item_history.xml.flat",
+        "source": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-main-34:\\layout\\item_history.xml"
+    },
+    {
+        "merged": "com.tanay.sqlvisualizer.app-merged_res-32:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.tanay.sqlvisualizer.app-main-34:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-merged_res-32:\\drawable_ic_grid.xml.flat",
+        "source": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-main-34:\\drawable\\ic_grid.xml"
+    },
+    {
+        "merged": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-merged_res-32:\\color_nav_item_color.xml.flat",
+        "source": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-main-34:\\color\\nav_item_color.xml"
+    },
+    {
+        "merged": "com.tanay.sqlvisualizer.app-merged_res-32:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.tanay.sqlvisualizer.app-main-34:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-merged_res-32:\\drawable_bg_step_num.xml.flat",
+        "source": "C:\\Users\\ghate\\.gradle\\daemon\\8.2\\com.tanay.sqlvisualizer.app-main-34:\\drawable\\bg_step_num.xml"
+    }
+]

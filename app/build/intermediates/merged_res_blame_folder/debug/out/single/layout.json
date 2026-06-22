@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "com.tanay.sqlvisualizer.app-mergeDebugResources-31:/layout/item_step.xml",
+        "source": "com.tanay.sqlvisualizer.app-main-34:/layout/item_step.xml"
+    },
+    {
+        "merged": "com.tanay.sqlvisualizer.app-mergeDebugResources-31:/layout/fragment_settings.xml",
+        "source": "com.tanay.sqlvisualizer.app-main-34:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.tanay.sqlvisualizer.app-mergeDebugResources-31:/layout/fragment_samples.xml",
+        "source": "com.tanay.sqlvisualizer.app-main-34:/layout/fragment_samples.xml"
+    },
+    {
+        "merged": "com.tanay.sqlvisualizer.app-mergeDebugResources-31:/layout/item_sample.xml",
+        "source": "com.tanay.sqlvisualizer.app-main-34:/layout/item_sample.xml"
+    },
+    {
+        "merged": "com.tanay.sqlvisualizer.app-mergeDebugResources-31:/layout/fragment_editor.xml",
+        "source": "com.tanay.sqlvisualizer.app-main-34:/layout/fragment_editor.xml"
+    },
+    {
+        "merged": "com.tanay.sqlvisualizer.app-mergeDebugResources-31:/layout/activity_splash.xml",
+        "source": "com.tanay.sqlvisualizer.app-main-34:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.tanay.sqlvisualizer.app-mergeDebugResources-31:/layout/activity_visualization.xml",
+        "source": "com.tanay.sqlvisualizer.app-main-34:/layout/activity_visualization.xml"
+    },
+    {
+        "merged": "com.tanay.sqlvisualizer.app-mergeDebugResources-31:/layout/fragment_history.xml",
+        "source": "com.tanay.sqlvisualizer.app-main-34:/layout/fragment_history.xml"
+    },
+    {
+        "merged": "com.tanay.sqlvisualizer.app-mergeDebugResources-31:/layout/activity_main.xml",
+        "source": "com.tanay.sqlvisualizer.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.tanay.sqlvisualizer.app-mergeDebugResources-31:/layout/item_history.xml",
+        "source": "com.tanay.sqlvisualizer.app-main-34:/layout/item_history.xml"
+    }
+]
